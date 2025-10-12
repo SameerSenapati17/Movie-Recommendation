@@ -1,0 +1,2102 @@
+{
+  "genres": [
+    {
+      "name": "Drama",
+      "count": 2300
+    },
+    {
+      "name": "Comedy",
+      "count": 1723
+    },
+    {
+      "name": "Thriller",
+      "count": 1275
+    },
+    {
+      "name": "Action",
+      "count": 1156
+    },
+    {
+      "name": "Romance",
+      "count": 895
+    },
+    {
+      "name": "Adventure",
+      "count": 792
+    },
+    {
+      "name": "Crime",
+      "count": 697
+    },
+    {
+      "name": "Science Fiction",
+      "count": 538
+    },
+    {
+      "name": "Horror",
+      "count": 520
+    },
+    {
+      "name": "Family",
+      "count": 514
+    },
+    {
+      "name": "Fantasy",
+      "count": 425
+    },
+    {
+      "name": "Mystery",
+      "count": 348
+    },
+    {
+      "name": "Animation",
+      "count": 234
+    },
+    {
+      "name": "History",
+      "count": 197
+    },
+    {
+      "name": "Music",
+      "count": 185
+    },
+    {
+      "name": "War",
+      "count": 144
+    },
+    {
+      "name": "Documentary",
+      "count": 110
+    },
+    {
+      "name": "Western",
+      "count": 82
+    },
+    {
+      "name": "Foreign",
+      "count": 34
+    },
+    {
+      "name": "TV Movie",
+      "count": 8
+    }
+  ],
+  "keywords": [
+    {
+      "name": "woman director",
+      "count": 324
+    },
+    {
+      "name": "independent film",
+      "count": 320
+    },
+    {
+      "name": "duringcreditsstinger",
+      "count": 308
+    },
+    {
+      "name": "based on novel",
+      "count": 198
+    },
+    {
+      "name": "murder",
+      "count": 189
+    },
+    {
+      "name": "aftercreditsstinger",
+      "count": 170
+    },
+    {
+      "name": "violence",
+      "count": 150
+    },
+    {
+      "name": "dystopia",
+      "count": 140
+    },
+    {
+      "name": "sport",
+      "count": 126
+    },
+    {
+      "name": "revenge",
+      "count": 118
+    },
+    {
+      "name": "sex",
+      "count": 111
+    },
+    {
+      "name": "friendship",
+      "count": 106
+    },
+    {
+      "name": "musical",
+      "count": 105
+    },
+    {
+      "name": "biography",
+      "count": 105
+    },
+    {
+      "name": "teenager",
+      "count": 99
+    },
+    {
+      "name": "3d",
+      "count": 98
+    },
+    {
+      "name": "love",
+      "count": 95
+    },
+    {
+      "name": "sequel",
+      "count": 94
+    },
+    {
+      "name": "suspense",
+      "count": 92
+    },
+    {
+      "name": "new york",
+      "count": 89
+    },
+    {
+      "name": "police",
+      "count": 85
+    },
+    {
+      "name": "los angeles",
+      "count": 81
+    },
+    {
+      "name": "high school",
+      "count": 80
+    },
+    {
+      "name": "alien",
+      "count": 76
+    },
+    {
+      "name": "prison",
+      "count": 72
+    },
+    {
+      "name": "nudity",
+      "count": 71
+    },
+    {
+      "name": "superhero",
+      "count": 70
+    },
+    {
+      "name": "family",
+      "count": 70
+    },
+    {
+      "name": "london england",
+      "count": 69
+    },
+    {
+      "name": "drug",
+      "count": 69
+    },
+    {
+      "name": "dying and death",
+      "count": 66
+    },
+    {
+      "name": "father son relationship",
+      "count": 65
+    },
+    {
+      "name": "daughter",
+      "count": 62
+    },
+    {
+      "name": "world war ii",
+      "count": 58
+    },
+    {
+      "name": "kidnapping",
+      "count": 57
+    },
+    {
+      "name": "wedding",
+      "count": 57
+    },
+    {
+      "name": "remake",
+      "count": 56
+    },
+    {
+      "name": "suicide",
+      "count": 56
+    },
+    {
+      "name": "serial killer",
+      "count": 56
+    },
+    {
+      "name": "magic",
+      "count": 55
+    },
+    {
+      "name": "friends",
+      "count": 54
+    },
+    {
+      "name": "corruption",
+      "count": 53
+    },
+    {
+      "name": "escape",
+      "count": 52
+    },
+    {
+      "name": "based on comic book",
+      "count": 52
+    },
+    {
+      "name": "hospital",
+      "count": 52
+    },
+    {
+      "name": "party",
+      "count": 52
+    },
+    {
+      "name": "time travel",
+      "count": 51
+    },
+    {
+      "name": "based on true story",
+      "count": 51
+    },
+    {
+      "name": "martial arts",
+      "count": 51
+    },
+    {
+      "name": "airplane",
+      "count": 50
+    },
+    {
+      "name": "investigation",
+      "count": 50
+    },
+    {
+      "name": "brother brother relationship",
+      "count": 49
+    },
+    {
+      "name": "survival",
+      "count": 49
+    },
+    {
+      "name": "fbi",
+      "count": 49
+    },
+    {
+      "name": "female nudity",
+      "count": 49
+    },
+    {
+      "name": "money",
+      "count": 48
+    },
+    {
+      "name": "blood",
+      "count": 48
+    },
+    {
+      "name": "future",
+      "count": 47
+    },
+    {
+      "name": "fight",
+      "count": 47
+    },
+    {
+      "name": "best friend",
+      "count": 46
+    },
+    {
+      "name": "secret",
+      "count": 46
+    },
+    {
+      "name": "cia",
+      "count": 46
+    },
+    {
+      "name": "music",
+      "count": 46
+    },
+    {
+      "name": "gay",
+      "count": 46
+    },
+    {
+      "name": "love of one's life",
+      "count": 45
+    },
+    {
+      "name": "lawyer",
+      "count": 45
+    },
+    {
+      "name": "zombie",
+      "count": 45
+    },
+    {
+      "name": "paris",
+      "count": 45
+    },
+    {
+      "name": "undercover",
+      "count": 44
+    },
+    {
+      "name": "war",
+      "count": 44
+    },
+    {
+      "name": "flashback",
+      "count": 44
+    },
+    {
+      "name": "small town",
+      "count": 44
+    },
+    {
+      "name": "based on young adult novel",
+      "count": 43
+    },
+    {
+      "name": "rescue",
+      "count": 43
+    },
+    {
+      "name": "explosion",
+      "count": 43
+    },
+    {
+      "name": "new love",
+      "count": 43
+    },
+    {
+      "name": "witch",
+      "count": 42
+    },
+    {
+      "name": "death",
+      "count": 42
+    },
+    {
+      "name": "jealousy",
+      "count": 42
+    },
+    {
+      "name": "conspiracy",
+      "count": 42
+    },
+    {
+      "name": "vampire",
+      "count": 42
+    },
+    {
+      "name": "wife husband relationship",
+      "count": 42
+    },
+    {
+      "name": "assassin",
+      "count": 42
+    },
+    {
+      "name": "rape",
+      "count": 42
+    },
+    {
+      "name": "shootout",
+      "count": 41
+    },
+    {
+      "name": "journalist",
+      "count": 41
+    },
+    {
+      "name": "prostitute",
+      "count": 41
+    },
+    {
+      "name": "divorce",
+      "count": 41
+    },
+    {
+      "name": "spy",
+      "count": 40
+    },
+    {
+      "name": "monster",
+      "count": 40
+    },
+    {
+      "name": "obsession",
+      "count": 40
+    },
+    {
+      "name": "teacher",
+      "count": 40
+    },
+    {
+      "name": "robbery",
+      "count": 40
+    },
+    {
+      "name": "soldier",
+      "count": 39
+    },
+    {
+      "name": "england",
+      "count": 39
+    },
+    {
+      "name": "dog",
+      "count": 39
+    },
+    {
+      "name": "new york city",
+      "count": 39
+    },
+    {
+      "name": "gore",
+      "count": 39
+    },
+    {
+      "name": "detective",
+      "count": 39
+    },
+    {
+      "name": "hotel",
+      "count": 39
+    }
+  ],
+  "actors": [
+    {
+      "name": "Samuel L. Jackson",
+      "count": 58
+    },
+    {
+      "name": "Robert De Niro",
+      "count": 55
+    },
+    {
+      "name": "Morgan Freeman",
+      "count": 46
+    },
+    {
+      "name": "Bruce Willis",
+      "count": 42
+    },
+    {
+      "name": "Matt Damon",
+      "count": 41
+    },
+    {
+      "name": "Steve Buscemi",
+      "count": 37
+    },
+    {
+      "name": "Brad Pitt",
+      "count": 37
+    },
+    {
+      "name": "Nicolas Cage",
+      "count": 37
+    },
+    {
+      "name": "Alec Baldwin",
+      "count": 37
+    },
+    {
+      "name": "Johnny Depp",
+      "count": 36
+    },
+    {
+      "name": "Owen Wilson",
+      "count": 36
+    },
+    {
+      "name": "Jim Broadbent",
+      "count": 33
+    },
+    {
+      "name": "Ben Kingsley",
+      "count": 33
+    },
+    {
+      "name": "Bill Murray",
+      "count": 33
+    },
+    {
+      "name": "Susan Sarandon",
+      "count": 33
+    },
+    {
+      "name": "Liam Neeson",
+      "count": 32
+    },
+    {
+      "name": "Anthony Hopkins",
+      "count": 32
+    },
+    {
+      "name": "Ben Stiller",
+      "count": 32
+    },
+    {
+      "name": "Robin Williams",
+      "count": 32
+    },
+    {
+      "name": "Will Ferrell",
+      "count": 32
+    },
+    {
+      "name": "Julia Roberts",
+      "count": 32
+    },
+    {
+      "name": "Willem Dafoe",
+      "count": 31
+    },
+    {
+      "name": "Mark Wahlberg",
+      "count": 31
+    },
+    {
+      "name": "Christopher Plummer",
+      "count": 31
+    },
+    {
+      "name": "Christopher Walken",
+      "count": 31
+    },
+    {
+      "name": "George Clooney",
+      "count": 31
+    },
+    {
+      "name": "Denzel Washington",
+      "count": 31
+    },
+    {
+      "name": "John Goodman",
+      "count": 30
+    },
+    {
+      "name": "Stanley Tucci",
+      "count": 30
+    },
+    {
+      "name": "Paul Giamatti",
+      "count": 30
+    },
+    {
+      "name": "Tom Hanks",
+      "count": 30
+    },
+    {
+      "name": "Woody Harrelson",
+      "count": 30
+    },
+    {
+      "name": "Tom Cruise",
+      "count": 30
+    },
+    {
+      "name": "Cameron Diaz",
+      "count": 30
+    },
+    {
+      "name": "John C. Reilly",
+      "count": 30
+    },
+    {
+      "name": "Richard Jenkins",
+      "count": 30
+    },
+    {
+      "name": "Michael Caine",
+      "count": 29
+    },
+    {
+      "name": "Laurence Fishburne",
+      "count": 29
+    },
+    {
+      "name": "Nicole Kidman",
+      "count": 29
+    },
+    {
+      "name": "Harrison Ford",
+      "count": 29
+    },
+    {
+      "name": "Antonio Banderas",
+      "count": 29
+    },
+    {
+      "name": "Julianne Moore",
+      "count": 29
+    },
+    {
+      "name": "Philip Seymour Hoffman",
+      "count": 29
+    },
+    {
+      "name": "Brian Cox",
+      "count": 29
+    },
+    {
+      "name": "Pierce Brosnan",
+      "count": 29
+    },
+    {
+      "name": "Meryl Streep",
+      "count": 29
+    },
+    {
+      "name": "Sigourney Weaver",
+      "count": 28
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "count": 28
+    },
+    {
+      "name": "Scarlett Johansson",
+      "count": 28
+    },
+    {
+      "name": "Ewan McGregor",
+      "count": 28
+    },
+    {
+      "name": "Eddie Murphy",
+      "count": 28
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "count": 28
+    },
+    {
+      "name": "Matthew McConaughey",
+      "count": 28
+    },
+    {
+      "name": "John Travolta",
+      "count": 28
+    },
+    {
+      "name": "Keith David",
+      "count": 28
+    },
+    {
+      "name": "Catherine Keener",
+      "count": 28
+    },
+    {
+      "name": "Robert Duvall",
+      "count": 28
+    },
+    {
+      "name": "Sylvester Stallone",
+      "count": 28
+    },
+    {
+      "name": "Gary Oldman",
+      "count": 27
+    },
+    {
+      "name": "Ben Affleck",
+      "count": 27
+    },
+    {
+      "name": "Tom Wilkinson",
+      "count": 27
+    },
+    {
+      "name": "John Hurt",
+      "count": 27
+    },
+    {
+      "name": "Brendan Gleeson",
+      "count": 27
+    },
+    {
+      "name": "Donald Sutherland",
+      "count": 27
+    },
+    {
+      "name": "Drew Barrymore",
+      "count": 27
+    },
+    {
+      "name": "Sandra Bullock",
+      "count": 27
+    },
+    {
+      "name": "Ed Harris",
+      "count": 27
+    },
+    {
+      "name": "Justin Long",
+      "count": 27
+    },
+    {
+      "name": "Adam Sandler",
+      "count": 27
+    },
+    {
+      "name": "Christian Bale",
+      "count": 26
+    },
+    {
+      "name": "Mark Ruffalo",
+      "count": 26
+    },
+    {
+      "name": "John Turturro",
+      "count": 26
+    },
+    {
+      "name": "John Cusack",
+      "count": 26
+    },
+    {
+      "name": "Danny Glover",
+      "count": 26
+    },
+    {
+      "name": "Charlize Theron",
+      "count": 26
+    },
+    {
+      "name": "Keanu Reeves",
+      "count": 26
+    },
+    {
+      "name": "Gerard Butler",
+      "count": 26
+    },
+    {
+      "name": "Dustin Hoffman",
+      "count": 26
+    },
+    {
+      "name": "William H. Macy",
+      "count": 26
+    },
+    {
+      "name": "Forest Whitaker",
+      "count": 26
+    },
+    {
+      "name": "John Leguizamo",
+      "count": 26
+    },
+    {
+      "name": "Sean Connery",
+      "count": 26
+    },
+    {
+      "name": "Bill Nighy",
+      "count": 25
+    },
+    {
+      "name": "Ralph Fiennes",
+      "count": 25
+    },
+    {
+      "name": "James Franco",
+      "count": 25
+    },
+    {
+      "name": "Judi Dench",
+      "count": 25
+    },
+    {
+      "name": "Kevin Costner",
+      "count": 25
+    },
+    {
+      "name": "Cate Blanchett",
+      "count": 25
+    },
+    {
+      "name": "Jack Black",
+      "count": 25
+    },
+    {
+      "name": "Steve Zahn",
+      "count": 25
+    },
+    {
+      "name": "Jim Carrey",
+      "count": 25
+    },
+    {
+      "name": "Paul Rudd",
+      "count": 25
+    },
+    {
+      "name": "Angelina Jolie",
+      "count": 25
+    },
+    {
+      "name": "Jude Law",
+      "count": 25
+    },
+    {
+      "name": "Luke Wilson",
+      "count": 25
+    },
+    {
+      "name": "Jason Statham",
+      "count": 25
+    },
+    {
+      "name": "Anne Hathaway",
+      "count": 24
+    },
+    {
+      "name": "Kirsten Dunst",
+      "count": 24
+    },
+    {
+      "name": "J.K. Simmons",
+      "count": 24
+    },
+    {
+      "name": "Amy Adams",
+      "count": 24
+    },
+    {
+      "name": "Russell Crowe",
+      "count": 24
+    },
+    {
+      "name": "Kate Winslet",
+      "count": 24
+    },
+    {
+      "name": "Hugh Jackman",
+      "count": 24
+    },
+    {
+      "name": "Jamie Foxx",
+      "count": 24
+    },
+    {
+      "name": "John Malkovich",
+      "count": 24
+    },
+    {
+      "name": "Seth Rogen",
+      "count": 24
+    },
+    {
+      "name": "Dennis Quaid",
+      "count": 24
+    },
+    {
+      "name": "Elias Koteas",
+      "count": 24
+    },
+    {
+      "name": "Luis Guzmán",
+      "count": 24
+    },
+    {
+      "name": "Gene Hackman",
+      "count": 24
+    },
+    {
+      "name": "Kevin Spacey",
+      "count": 23
+    },
+    {
+      "name": "James Marsden",
+      "count": 23
+    },
+    {
+      "name": "Will Smith",
+      "count": 23
+    },
+    {
+      "name": "Tommy Lee Jones",
+      "count": 23
+    },
+    {
+      "name": "Bill Hader",
+      "count": 23
+    },
+    {
+      "name": "Jeff Bridges",
+      "count": 23
+    },
+    {
+      "name": "Bruce Greenwood",
+      "count": 23
+    },
+    {
+      "name": "Channing Tatum",
+      "count": 23
+    },
+    {
+      "name": "Terrence Howard",
+      "count": 23
+    },
+    {
+      "name": "Kristen Wiig",
+      "count": 23
+    },
+    {
+      "name": "Kevin Bacon",
+      "count": 23
+    },
+    {
+      "name": "Val Kilmer",
+      "count": 23
+    },
+    {
+      "name": "Jason Bateman",
+      "count": 23
+    },
+    {
+      "name": "Mel Gibson",
+      "count": 23
+    },
+    {
+      "name": "Vince Vaughn",
+      "count": 23
+    },
+    {
+      "name": "Dan Aykroyd",
+      "count": 23
+    },
+    {
+      "name": "Queen Latifah",
+      "count": 23
+    },
+    {
+      "name": "Al Pacino",
+      "count": 23
+    },
+    {
+      "name": "Danny DeVito",
+      "count": 23
+    },
+    {
+      "name": "Patricia Clarkson",
+      "count": 23
+    },
+    {
+      "name": "Ciarán Hinds",
+      "count": 22
+    },
+    {
+      "name": "James Cromwell",
+      "count": 22
+    },
+    {
+      "name": "Ron Perlman",
+      "count": 22
+    },
+    {
+      "name": "Don Cheadle",
+      "count": 22
+    },
+    {
+      "name": "Helena Bonham Carter",
+      "count": 22
+    },
+    {
+      "name": "Jeffrey Wright",
+      "count": 22
+    },
+    {
+      "name": "Michael Shannon",
+      "count": 22
+    },
+    {
+      "name": "Naomi Watts",
+      "count": 22
+    },
+    {
+      "name": "Leonardo DiCaprio",
+      "count": 22
+    },
+    {
+      "name": "Joan Cusack",
+      "count": 22
+    },
+    {
+      "name": "Dwayne Johnson",
+      "count": 22
+    },
+    {
+      "name": "Steve Carell",
+      "count": 22
+    },
+    {
+      "name": "Jonah Hill",
+      "count": 22
+    },
+    {
+      "name": "Jon Voight",
+      "count": 22
+    },
+    {
+      "name": "Ving Rhames",
+      "count": 22
+    },
+    {
+      "name": "Rosario Dawson",
+      "count": 22
+    },
+    {
+      "name": "Jennifer Lopez",
+      "count": 22
+    },
+    {
+      "name": "Robert Patrick",
+      "count": 22
+    },
+    {
+      "name": "Eugene Levy",
+      "count": 22
+    },
+    {
+      "name": "Alan Arkin",
+      "count": 22
+    },
+    {
+      "name": "David Koechner",
+      "count": 22
+    },
+    {
+      "name": "Giovanni Ribisi",
+      "count": 21
+    },
+    {
+      "name": "Stellan Skarsgård",
+      "count": 21
+    },
+    {
+      "name": "Geoffrey Rush",
+      "count": 21
+    },
+    {
+      "name": "Josh Brolin",
+      "count": 21
+    },
+    {
+      "name": "Bill Paxton",
+      "count": 21
+    },
+    {
+      "name": "Anthony Mackie",
+      "count": 21
+    },
+    {
+      "name": "Paul Bettany",
+      "count": 21
+    },
+    {
+      "name": "Judy Greer",
+      "count": 21
+    },
+    {
+      "name": "Alfred Molina",
+      "count": 21
+    },
+    {
+      "name": "Gwyneth Paltrow",
+      "count": 21
+    },
+    {
+      "name": "Helen Mirren",
+      "count": 21
+    },
+    {
+      "name": "Jake Gyllenhaal",
+      "count": 21
+    },
+    {
+      "name": "Amanda Peet",
+      "count": 21
+    },
+    {
+      "name": "Rose Byrne",
+      "count": 21
+    },
+    {
+      "name": "Anthony Anderson",
+      "count": 21
+    },
+    {
+      "name": "Colin Farrell",
+      "count": 21
+    },
+    {
+      "name": "Natalie Portman",
+      "count": 21
+    },
+    {
+      "name": "Allison Janney",
+      "count": 21
+    },
+    {
+      "name": "Billy Bob Thornton",
+      "count": 21
+    },
+    {
+      "name": "Peter Stormare",
+      "count": 21
+    },
+    {
+      "name": "Edward Norton",
+      "count": 21
+    },
+    {
+      "name": "Jeff Daniels",
+      "count": 21
+    },
+    {
+      "name": "Viggo Mortensen",
+      "count": 21
+    },
+    {
+      "name": "Greg Kinnear",
+      "count": 21
+    },
+    {
+      "name": "Sean Penn",
+      "count": 21
+    },
+    {
+      "name": "Jennifer Aniston",
+      "count": 21
+    },
+    {
+      "name": "Marisa Tomei",
+      "count": 21
+    },
+    {
+      "name": "Morris Chestnut",
+      "count": 21
+    },
+    {
+      "name": "Ice Cube",
+      "count": 21
+    },
+    {
+      "name": "Ethan Hawke",
+      "count": 21
+    },
+    {
+      "name": "Zoe Saldana",
+      "count": 20
+    },
+    {
+      "name": "Michael Gambon",
+      "count": 20
+    },
+    {
+      "name": "Ryan Reynolds",
+      "count": 20
+    },
+    {
+      "name": "Whoopi Goldberg",
+      "count": 20
+    },
+    {
+      "name": "Ray Winstone",
+      "count": 20
+    },
+    {
+      "name": "Jackie Chan",
+      "count": 20
+    },
+    {
+      "name": "Sean Bean",
+      "count": 20
+    },
+    {
+      "name": "Aaron Eckhart",
+      "count": 20
+    },
+    {
+      "name": "Maggie Gyllenhaal",
+      "count": 20
+    },
+    {
+      "name": "Reese Witherspoon",
+      "count": 20
+    },
+    {
+      "name": "Kevin Kline",
+      "count": 20
+    },
+    {
+      "name": "Salma Hayek",
+      "count": 20
+    },
+    {
+      "name": "Maria Bello",
+      "count": 20
+    },
+    {
+      "name": "Dennis Hopper",
+      "count": 20
+    },
+    {
+      "name": "Mickey Rourke",
+      "count": 20
+    },
+    {
+      "name": "Sam Rockwell",
+      "count": 20
+    },
+    {
+      "name": "Bradley Cooper",
+      "count": 20
+    },
+    {
+      "name": "Casey Affleck",
+      "count": 20
+    },
+    {
+      "name": "Elizabeth Banks",
+      "count": 20
+    }
+  ],
+  "directors": [
+    {
+      "name": "Steven Spielberg",
+      "count": 27
+    },
+    {
+      "name": "Woody Allen",
+      "count": 22
+    },
+    {
+      "name": "Martin Scorsese",
+      "count": 21
+    },
+    {
+      "name": "Clint Eastwood",
+      "count": 20
+    },
+    {
+      "name": "Robert Rodriguez",
+      "count": 17
+    },
+    {
+      "name": "Ridley Scott",
+      "count": 16
+    },
+    {
+      "name": "Spike Lee",
+      "count": 16
+    },
+    {
+      "name": "Tim Burton",
+      "count": 15
+    },
+    {
+      "name": "Steven Soderbergh",
+      "count": 15
+    },
+    {
+      "name": "Renny Harlin",
+      "count": 15
+    },
+    {
+      "name": "Oliver Stone",
+      "count": 14
+    },
+    {
+      "name": "Robert Zemeckis",
+      "count": 13
+    },
+    {
+      "name": "Ron Howard",
+      "count": 13
+    },
+    {
+      "name": "Joel Schumacher",
+      "count": 13
+    },
+    {
+      "name": "Barry Levinson",
+      "count": 13
+    },
+    {
+      "name": "Michael Bay",
+      "count": 12
+    },
+    {
+      "name": "Tony Scott",
+      "count": 12
+    },
+    {
+      "name": "Brian De Palma",
+      "count": 12
+    },
+    {
+      "name": "Peter Farrelly",
+      "count": 12
+    },
+    {
+      "name": "Joel Coen",
+      "count": 12
+    },
+    {
+      "name": "Francis Ford Coppola",
+      "count": 12
+    },
+    {
+      "name": "Kevin Smith",
+      "count": 12
+    },
+    {
+      "name": "Sam Raimi",
+      "count": 11
+    },
+    {
+      "name": "Shawn Levy",
+      "count": 11
+    },
+    {
+      "name": "Richard Donner",
+      "count": 11
+    },
+    {
+      "name": "Chris Columbus",
+      "count": 11
+    },
+    {
+      "name": "Bobby Farrelly",
+      "count": 11
+    },
+    {
+      "name": "Rob Reiner",
+      "count": 11
+    },
+    {
+      "name": "Wes Craven",
+      "count": 11
+    },
+    {
+      "name": "Richard Linklater",
+      "count": 11
+    },
+    {
+      "name": "Brett Ratner",
+      "count": 10
+    },
+    {
+      "name": "David Fincher",
+      "count": 10
+    },
+    {
+      "name": "John McTiernan",
+      "count": 10
+    },
+    {
+      "name": "Quentin Tarantino",
+      "count": 10
+    },
+    {
+      "name": "Paul W.S. Anderson",
+      "count": 10
+    },
+    {
+      "name": "John Carpenter",
+      "count": 10
+    },
+    {
+      "name": "Stephen Frears",
+      "count": 10
+    },
+    {
+      "name": "Peter Jackson",
+      "count": 9
+    },
+    {
+      "name": "Rob Cohen",
+      "count": 9
+    },
+    {
+      "name": "M. Night Shyamalan",
+      "count": 9
+    },
+    {
+      "name": "Phillip Noyce",
+      "count": 9
+    },
+    {
+      "name": "Dennis Dugan",
+      "count": 9
+    },
+    {
+      "name": "Lasse Hallström",
+      "count": 9
+    },
+    {
+      "name": "Tyler Perry",
+      "count": 9
+    },
+    {
+      "name": "Christopher Nolan",
+      "count": 8
+    },
+    {
+      "name": "Bryan Singer",
+      "count": 8
+    },
+    {
+      "name": "Marc Forster",
+      "count": 8
+    },
+    {
+      "name": "Martin Campbell",
+      "count": 8
+    },
+    {
+      "name": "Roland Emmerich",
+      "count": 8
+    },
+    {
+      "name": "George Miller",
+      "count": 8
+    },
+    {
+      "name": "Ang Lee",
+      "count": 8
+    },
+    {
+      "name": "James Mangold",
+      "count": 8
+    },
+    {
+      "name": "Paul Weitz",
+      "count": 8
+    },
+    {
+      "name": "Simon West",
+      "count": 8
+    },
+    {
+      "name": "Jay Roach",
+      "count": 8
+    },
+    {
+      "name": "Adam Shankman",
+      "count": 8
+    },
+    {
+      "name": "Ivan Reitman",
+      "count": 8
+    },
+    {
+      "name": "F. Gary Gray",
+      "count": 8
+    },
+    {
+      "name": "Antoine Fuqua",
+      "count": 8
+    },
+    {
+      "name": "Garry Marshall",
+      "count": 8
+    },
+    {
+      "name": "David O. Russell",
+      "count": 8
+    },
+    {
+      "name": "Harold Ramis",
+      "count": 8
+    },
+    {
+      "name": "Donald Petrie",
+      "count": 8
+    },
+    {
+      "name": "Stephen Herek",
+      "count": 8
+    },
+    {
+      "name": "Neil Jordan",
+      "count": 8
+    },
+    {
+      "name": "Danny Boyle",
+      "count": 8
+    },
+    {
+      "name": "David Gordon Green",
+      "count": 8
+    },
+    {
+      "name": "Gus Van Sant",
+      "count": 8
+    },
+    {
+      "name": "Ethan Coen",
+      "count": 8
+    },
+    {
+      "name": "Alfred Hitchcock",
+      "count": 8
+    },
+    {
+      "name": "James Cameron",
+      "count": 7
+    },
+    {
+      "name": "Gore Verbinski",
+      "count": 7
+    },
+    {
+      "name": "Sam Mendes",
+      "count": 7
+    },
+    {
+      "name": "Zack Snyder",
+      "count": 7
+    },
+    {
+      "name": "Barry Sonnenfeld",
+      "count": 7
+    },
+    {
+      "name": "James Wan",
+      "count": 7
+    },
+    {
+      "name": "Mike Newell",
+      "count": 7
+    },
+    {
+      "name": "Lilly Wachowski",
+      "count": 7
+    },
+    {
+      "name": "Lana Wachowski",
+      "count": 7
+    },
+    {
+      "name": "Tom Shadyac",
+      "count": 7
+    },
+    {
+      "name": "Doug Liman",
+      "count": 7
+    },
+    {
+      "name": "Jon Turteltaub",
+      "count": 7
+    },
+    {
+      "name": "Wolfgang Petersen",
+      "count": 7
+    },
+    {
+      "name": "Kenneth Branagh",
+      "count": 7
+    },
+    {
+      "name": "Edward Zwick",
+      "count": 7
+    },
+    {
+      "name": "Paul Greengrass",
+      "count": 7
+    },
+    {
+      "name": "Guy Ritchie",
+      "count": 7
+    },
+    {
+      "name": "John Woo",
+      "count": 7
+    },
+    {
+      "name": "Tim Story",
+      "count": 7
+    },
+    {
+      "name": "Roger Donaldson",
+      "count": 7
+    },
+    {
+      "name": "Frank Coraci",
+      "count": 7
+    },
+    {
+      "name": "Frank Oz",
+      "count": 7
+    },
+    {
+      "name": "Peter Segal",
+      "count": 7
+    },
+    {
+      "name": "George A. Romero",
+      "count": 7
+    },
+    {
+      "name": "Todd Phillips",
+      "count": 7
+    },
+    {
+      "name": "Terry Gilliam",
+      "count": 7
+    },
+    {
+      "name": "Joe Dante",
+      "count": 7
+    },
+    {
+      "name": "John Singleton",
+      "count": 7
+    },
+    {
+      "name": "Curtis Hanson",
+      "count": 7
+    },
+    {
+      "name": "Wes Anderson",
+      "count": 7
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "count": 4490
+    },
+    {
+      "name": "Français",
+      "count": 438
+    },
+    {
+      "name": "Español",
+      "count": 351
+    },
+    {
+      "name": "Deutsch",
+      "count": 262
+    },
+    {
+      "name": "Italiano",
+      "count": 188
+    },
+    {
+      "name": "Pусский",
+      "count": 185
+    },
+    {
+      "name": "普通话",
+      "count": 107
+    },
+    {
+      "name": "日本語",
+      "count": 97
+    },
+    {
+      "name": "Português",
+      "count": 68
+    },
+    {
+      "name": "العربية",
+      "count": 67
+    },
+    {
+      "name": "",
+      "count": 54
+    },
+    {
+      "name": "Polski",
+      "count": 53
+    },
+    {
+      "name": "Latin",
+      "count": 52
+    },
+    {
+      "name": "हिन्दी",
+      "count": 48
+    },
+    {
+      "name": "广州话 / 廣州話",
+      "count": 48
+    },
+    {
+      "name": "Magyar",
+      "count": 42
+    },
+    {
+      "name": "ภาษาไทย",
+      "count": 40
+    },
+    {
+      "name": "Český",
+      "count": 38
+    },
+    {
+      "name": "עִבְרִית",
+      "count": 33
+    },
+    {
+      "name": "한국어/조선말",
+      "count": 32
+    },
+    {
+      "name": "svenska",
+      "count": 22
+    },
+    {
+      "name": "ελληνικά",
+      "count": 20
+    },
+    {
+      "name": "Türkçe",
+      "count": 18
+    },
+    {
+      "name": "Tiếng Việt",
+      "count": 17
+    },
+    {
+      "name": "اردو",
+      "count": 15
+    },
+    {
+      "name": "Dansk",
+      "count": 14
+    },
+    {
+      "name": "Română",
+      "count": 13
+    },
+    {
+      "name": "Norsk",
+      "count": 13
+    },
+    {
+      "name": "فارسی",
+      "count": 12
+    },
+    {
+      "name": "Nederlands",
+      "count": 10
+    },
+    {
+      "name": "Український",
+      "count": 9
+    },
+    {
+      "name": "Kiswahili",
+      "count": 8
+    },
+    {
+      "name": "Afrikaans",
+      "count": 7
+    },
+    {
+      "name": "Gaeilge",
+      "count": 6
+    },
+    {
+      "name": "Srpski",
+      "count": 6
+    },
+    {
+      "name": "Íslenska",
+      "count": 5
+    },
+    {
+      "name": "தமிழ்",
+      "count": 4
+    },
+    {
+      "name": "ਪੰਜਾਬੀ",
+      "count": 4
+    },
+    {
+      "name": "shqip",
+      "count": 4
+    },
+    {
+      "name": "Hrvatski",
+      "count": 4
+    },
+    {
+      "name": "isiZulu",
+      "count": 4
+    },
+    {
+      "name": "Somali",
+      "count": 3
+    },
+    {
+      "name": "suomi",
+      "count": 3
+    },
+    {
+      "name": "български език",
+      "count": 3
+    },
+    {
+      "name": "Esperanto",
+      "count": 2
+    },
+    {
+      "name": "Eesti",
+      "count": 2
+    },
+    {
+      "name": "Bosanski",
+      "count": 2
+    },
+    {
+      "name": "Slovenčina",
+      "count": 2
+    },
+    {
+      "name": "қазақ",
+      "count": 2
+    },
+    {
+      "name": "Cymraeg",
+      "count": 2
+    }
+  ],
+  "production_companies": [
+    {
+      "name": "Warner Bros.",
+      "count": 320
+    },
+    {
+      "name": "Universal Pictures",
+      "count": 311
+    },
+    {
+      "name": "Paramount Pictures",
+      "count": 285
+    },
+    {
+      "name": "Twentieth Century Fox Film Corporation",
+      "count": 223
+    },
+    {
+      "name": "Columbia Pictures",
+      "count": 201
+    },
+    {
+      "name": "New Line Cinema",
+      "count": 165
+    },
+    {
+      "name": "Metro-Goldwyn-Mayer (MGM)",
+      "count": 122
+    },
+    {
+      "name": "Touchstone Pictures",
+      "count": 118
+    },
+    {
+      "name": "Walt Disney Pictures",
+      "count": 114
+    },
+    {
+      "name": "Relativity Media",
+      "count": 102
+    },
+    {
+      "name": "Columbia Pictures Corporation",
+      "count": 96
+    },
+    {
+      "name": "Miramax Films",
+      "count": 94
+    },
+    {
+      "name": "Village Roadshow Pictures",
+      "count": 81
+    },
+    {
+      "name": "DreamWorks SKG",
+      "count": 79
+    },
+    {
+      "name": "Canal+",
+      "count": 75
+    },
+    {
+      "name": "United Artists",
+      "count": 75
+    },
+    {
+      "name": "Regency Enterprises",
+      "count": 69
+    },
+    {
+      "name": "Fox Searchlight Pictures",
+      "count": 64
+    },
+    {
+      "name": "Dune Entertainment",
+      "count": 59
+    },
+    {
+      "name": "Lionsgate",
+      "count": 56
+    },
+    {
+      "name": "Fox 2000 Pictures",
+      "count": 55
+    },
+    {
+      "name": "TriStar Pictures",
+      "count": 55
+    },
+    {
+      "name": "Dimension Films",
+      "count": 54
+    },
+    {
+      "name": "Working Title Films",
+      "count": 53
+    },
+    {
+      "name": "Summit Entertainment",
+      "count": 52
+    },
+    {
+      "name": "Amblin Entertainment",
+      "count": 49
+    },
+    {
+      "name": "The Weinstein Company",
+      "count": 42
+    },
+    {
+      "name": "StudioCanal",
+      "count": 41
+    },
+    {
+      "name": "New Regency Pictures",
+      "count": 40
+    },
+    {
+      "name": "Castle Rock Entertainment",
+      "count": 40
+    },
+    {
+      "name": "Screen Gems",
+      "count": 39
+    },
+    {
+      "name": "Spyglass Entertainment",
+      "count": 38
+    },
+    {
+      "name": "BBC Films",
+      "count": 38
+    },
+    {
+      "name": "Scott Rudin Productions",
+      "count": 37
+    },
+    {
+      "name": "Imagine Entertainment",
+      "count": 36
+    },
+    {
+      "name": "Film4",
+      "count": 36
+    },
+    {
+      "name": "Focus Features",
+      "count": 36
+    },
+    {
+      "name": "UK Film Council",
+      "count": 36
+    },
+    {
+      "name": "Legendary Pictures",
+      "count": 34
+    },
+    {
+      "name": "Davis Entertainment",
+      "count": 34
+    },
+    {
+      "name": "Lions Gate Films",
+      "count": 34
+    },
+    {
+      "name": "Revolution Studios",
+      "count": 34
+    },
+    {
+      "name": "Lakeshore Entertainment",
+      "count": 34
+    },
+    {
+      "name": "Silver Pictures",
+      "count": 33
+    },
+    {
+      "name": "Epsilon Motion Pictures",
+      "count": 32
+    },
+    {
+      "name": "Happy Madison Productions",
+      "count": 32
+    },
+    {
+      "name": "DreamWorks Animation",
+      "count": 31
+    },
+    {
+      "name": "Original Film",
+      "count": 30
+    },
+    {
+      "name": "Ingenious Film Partners",
+      "count": 29
+    },
+    {
+      "name": "Millennium Films",
+      "count": 29
+    }
+  ],
+  "year_range": {
+    "min": 1916,
+    "max": 2017
+  },
+  "rating_range": {
+    "min": 0.0,
+    "max": 10.0
+  }
+}

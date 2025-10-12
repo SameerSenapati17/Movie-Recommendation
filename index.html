@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineMatch - Movie Recommender</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <span class="logo-icon">🎬</span>
+            <span class="logo-text"
+              >Cine<span class="logo-highlight">Match</span></span
+            >
+          </div>
+          <div class="header-status">
+            <a href="onboarding.html" class="onboarding-link"
+              >Tell Us Your Preferences</a
+            >
+            <div id="apiStatus" class="status-indicator">
+              <span class="status-dot"></span>
+              <span class="status-text">Connecting...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Discover Your Next
+            <span class="hero-highlight">Favorite Movie</span>
+          </h1>
+          <p class="hero-subtitle">
+            AI-powered recommendations based on 4,806 movies
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+      <div class="container">
+        <div class="search-container">
+          <div class="search-box">
+            <svg
+              class="search-icon"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search for a movie..."
+              autocomplete="off"
+            />
+            <div id="clearSearch" class="clear-search hidden">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </div>
+          </div>
+          <div id="searchResults" class="search-results hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Movie Section -->
+    <section id="selectedSection" class="selected-section hidden">
+      <div class="container">
+        <div class="selected-movie-card">
+          <div class="selected-movie-content">
+            <div class="selected-movie-poster">
+              <div class="poster-placeholder">
+                <svg
+                  width="80"
+                  height="80"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="2.18"
+                    ry="2.18"
+                  ></rect>
+                  <line x1="7" y1="2" x2="7" y2="22"></line>
+                  <line x1="17" y1="2" x2="17" y2="22"></line>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <line x1="2" y1="7" x2="7" y2="7"></line>
+                  <line x1="2" y1="17" x2="7" y2="17"></line>
+                  <line x1="17" y1="17" x2="22" y2="17"></line>
+                  <line x1="17" y1="7" x2="22" y2="7"></line>
+                </svg>
+              </div>
+            </div>
+            <div class="selected-movie-info">
+              <div class="selected-movie-badge">Selected Movie</div>
+              <h2 id="selectedMovieTitle" class="selected-movie-title"></h2>
+              <button id="getRecommendationsBtn" class="btn-primary">
+                <span class="btn-text">Get Recommendations</span>
+                <svg
+                  class="btn-icon"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Section -->
+    <section id="loadingSection" class="loading-section hidden">
+      <div class="container">
+        <div class="loading-content">
+          <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+          </div>
+          <p class="loading-text">Finding perfect matches...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendationsSection" class="recommendations-section hidden">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Recommended For You</h2>
+          <p class="section-subtitle">Based on your selection</p>
+        </div>
+        <div id="recommendationsGrid" class="recommendations-grid"></div>
+      </div>
+    </section>
+
+    <!-- Sentiment Analysis Modal -->
+    <div id="sentimentModal" class="sentiment-modal hidden">
+      <div
+        class="sentiment-modal-overlay"
+        onclick="closeSentimentModal()"
+      ></div>
+      <div class="sentiment-modal-content">
+        <div class="sentiment-modal-header">
+          <h2 id="sentimentMovieTitle">Movie Reviews & Sentiment</h2>
+          <button class="modal-close-btn" onclick="closeSentimentModal()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div id="sentimentLoading" class="sentiment-loading">
+          <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+          </div>
+          <p>Analyzing reviews...</p>
+        </div>
+
+        <div id="sentimentResults" class="sentiment-results hidden">
+          <!-- Overall Sentiment -->
+          <div class="sentiment-overall">
+            <div class="sentiment-emoji" id="sentimentEmoji">😊</div>
+            <div class="sentiment-label" id="sentimentLabel">Positive</div>
+            <div class="sentiment-stats">
+              <span id="reviewCount">0 reviews analyzed</span>
+            </div>
+          </div>
+
+          <!-- Sentiment Distribution Chart -->
+          <div class="sentiment-chart-container">
+            <canvas id="sentimentChart"></canvas>
+          </div>
+
+          <!-- Sentiment Scores -->
+          <div class="sentiment-scores">
+            <div class="score-item">
+              <label>Average Sentiment</label>
+              <div class="score-bar">
+                <div class="score-fill" id="polarityBar"></div>
+              </div>
+              <span id="polarityValue">0%</span>
+            </div>
+            <div class="score-item">
+              <label>Subjectivity</label>
+              <div class="score-bar">
+                <div class="score-fill subjectivity" id="subjectivityBar"></div>
+              </div>
+              <span id="subjectivityValue">0%</span>
+            </div>
+          </div>
+
+          <!-- Individual Reviews -->
+          <div class="reviews-section">
+            <h3>Individual Reviews</h3>
+            <div id="reviewsList" class="reviews-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Message -->
+    <div id="errorToast" class="error-toast hidden">
+      <div class="error-content">
+        <svg
+          class="error-icon"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <span id="errorMessage"></span>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p class="footer-text">
+            Powered by AI • 4,806 Movies • Content-Based Filtering
+          </p>
+          <p class="footer-copyright">© 2025 CineMatch. Build with ❤️</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

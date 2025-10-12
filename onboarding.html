@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Tell Us Your Preferences</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="onboarding-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🎬</span>
+                    <span class="logo-text">Cine<span class="logo-highlight">Match</span></span>
+                </div>
+                <a href="index.html" class="skip-link">Skip to Search →</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Onboarding Hero -->
+    <section class="onboarding-hero">
+        <div class="container">
+            <div class="onboarding-header">
+                <h1 class="onboarding-title">Tell Us What You Love</h1>
+                <p class="onboarding-subtitle">We'll find the perfect movies for you</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preference Form -->
+    <section class="preference-form-section">
+        <div class="container">
+            <form id="preferenceForm" class="preference-form">
+                
+                <!-- Step 1: Genres -->
+                <div class="form-step active" data-step="1">
+                    <div class="step-header">
+                        <span class="step-number">1</span>
+                        <h2 class="step-title">What genres do you enjoy?</h2>
+                        <p class="step-subtitle">Select at least 1 genre</p>
+                    </div>
+                    <div id="genresGrid" class="selection-grid">
+                        <div class="loading-spinner-small">Loading genres...</div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Actors -->
+                <div class="form-step" data-step="2">
+                    <div class="step-header">
+                        <span class="step-number">2</span>
+                        <h2 class="step-title">Favorite actors?</h2>
+                        <p class="step-subtitle">Optional - Select your favorite actors</p>
+                    </div>
+                    <div class="search-box-small">
+                        <input type="text" id="actorSearch" placeholder="Search actors..." class="search-input-small">
+                    </div>
+                    <div id="actorsGrid" class="selection-grid">
+                        <div class="loading-spinner-small">Loading actors...</div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Directors -->
+                <div class="form-step" data-step="3">
+                    <div class="step-header">
+                        <span class="step-number">3</span>
+                        <h2 class="step-title">Favorite directors?</h2>
+                        <p class="step-subtitle">Optional - Select your favorite directors</p>
+                    </div>
+                    <div class="search-box-small">
+                        <input type="text" id="directorSearch" placeholder="Search directors..." class="search-input-small">
+                    </div>
+                    <div id="directorsGrid" class="selection-grid">
+                        <div class="loading-spinner-small">Loading directors...</div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Filters -->
+                <div class="form-step" data-step="4">
+                    <div class="step-header">
+                        <span class="step-number">4</span>
+                        <h2 class="step-title">Any preferences?</h2>
+                        <p class="step-subtitle">Optional - Set year and rating filters</p>
+                    </div>
+                    <div class="filters-grid">
+                        <div class="filter-group">
+                            <label class="filter-label">Release Year</label>
+                            <div class="range-inputs">
+                                <input type="number" id="minYear" placeholder="From" class="filter-input">
+                                <span class="range-separator">to</span>
+                                <input type="number" id="maxYear" placeholder="To" class="filter-input">
+                            </div>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Minimum Rating</label>
+                            <div class="rating-slider">
+                                <input type="range" id="minRating" min="0" max="10" step="0.5" value="0" class="slider">
+                                <span id="ratingValue" class="rating-value">0.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="form-navigation">
+                    <button type="button" id="prevBtn" class="btn-secondary hidden">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="19" y1="12" x2="5" y2="12"></line>
+                            <polyline points="12 19 5 12 12 5"></polyline>
+                        </svg>
+                        Previous
+                    </button>
+                    <button type="button" id="nextBtn" class="btn-primary">
+                        Next
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    <button type="submit" id="submitBtn" class="btn-primary hidden">
+                        Get Recommendations
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Selected Count -->
+                <div class="selected-summary">
+                    <span id="selectedCount">0 preferences selected</span>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Loading Section -->
+    <section id="loadingSection" class="loading-section hidden">
+        <div class="container">
+            <div class="loading-content">
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <p class="loading-text">Finding movies you'll love...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="resultsSection" class="recommendations-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Movies Picked Just For You</h2>
+                <p class="section-subtitle" id="matchCount"></p>
+                <div style="display: flex; gap: 16px; justify-content: center; margin-top: 20px; flex-wrap: wrap;">
+                    <button onclick="startOver()" class="btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1 4 1 10 7 10"></polyline>
+                            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                        </svg>
+                        Start Over
+                    </button>
+                    <button onclick="window.location.href='index.html'" class="btn-secondary">
+                        Try Movie Search Instead
+                    </button>
+                </div>
+            </div>
+            <div id="resultsGrid" class="recommendations-grid"></div>
+        </div>
+    </section>
+
+    <!-- Error Toast -->
+    <div id="errorToast" class="error-toast hidden">
+        <div class="error-content">
+            <svg class="error-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span id="errorMessage"></span>
+        </div>
+    </div>
+
+    <script src="onboarding-script.js"></script>
+</body>
+</html>

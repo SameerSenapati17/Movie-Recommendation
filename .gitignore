@@ -1,0 +1,5 @@
+movie-recommender-system-tmdb-dataset\venv
+movie-recommender-system-tmdb-dataset\tmdb_5000_credits.csv
+movie-recommender-system-tmdb-dataset\tmdb_5000_movies.csv
+movie-recommender-system-tmdb-dataset\PUSH_TO_YOUR_GITHUB.md
+movie-recommender-system-tmdb-dataset\model\similarity.pkl
