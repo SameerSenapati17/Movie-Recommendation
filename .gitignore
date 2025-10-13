@@ -1,9 +1,28 @@
-movie-recommender-system-tmdb-dataset\venv
-movie-recommender-system-tmdb-dataset\tmdb_5000_credits.csv
-movie-recommender-system-tmdb-dataset\tmdb_5000_movies.csv
-movie-recommender-system-tmdb-dataset\PUSH_TO_YOUR_GITHUB.md
-movie-recommender-system-tmdb-dataset\model\similarity.pkl
-movie-recommender-system-tmdb-dataset\__pycache__
-movie-recommender-system-tmdb-dataset\venv
-movie-recommender-system-tmdb-dataset\README.md
-movie-recommender-system-tmdb-dataset\API_README.md
+# Virtual environment
+venv/
+.venv/
+
+# Large dataset files
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
+
+# Large model files
+model/similarity.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Documentation (if you don't want to push)
+PUSH_TO_YOUR_GITHUB.md
+API_README.md
+SENTIMENT_ANALYSIS_GUIDE.md
+reviews.txt
+PROJECT_SUMMARY.md
+FIX_GITHUB_PUSH.bat
+FASTAPI_MIGRATION.md
+.env.example
